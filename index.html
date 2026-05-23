@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var g1=0; 
+        var g2=1; 
+        var g3; 
+        var num=prompt("enter the limit to generate fabonacci sequence");
+        document.write(g1+"<br>");
+        document.write(g2+"<br>");
+        for(var i=3; i<=num; i++){
+            g3=g2+g1;
+            g1=g2;
+            g2=g3;
+            document.write(g3+"<br>")
+        }
+    </script>
+</body>
+</html>
